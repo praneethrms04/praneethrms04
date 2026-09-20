@@ -36,7 +36,7 @@
 
 ## 👨‍💻 About Me
 
-**Full Stack Developer transitioning into AI Engineering**, with **3+ years of experience** building and shipping production web applications using **React, Next.js, Node.js, TypeScript, Express.js, MongoDB, and Python**.
+**Full Stack Developer transitioning into AI Engineering**, with **4+ years of experience** building and shipping production web applications using **React, Next.js, Node.js, TypeScript, Express.js, MongoDB, and Python**.
 
 Currently expanding into **Generative AI and LLM application development**, focusing on **Python, LangChain, RAG, embeddings, vector databases, prompt engineering, and AI-powered applications**.
 
