@@ -12,8 +12,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Full%20Stack%20Developer-0E75B6?style=for-the-badge" alt="Full Stack Developer"/>
-  <img src="https://img.shields.io/badge/AI%20Engineer-7B61FF?style=for-the-badge" alt="AI Engineer"/>
-  <img src="https://img.shields.io/badge/3%2B%20Years-1572B6?style=for-the-badge" alt="Experience"/>
+  
   <img src="https://img.shields.io/badge/India-2D3748?style=for-the-badge" alt="Location"/>
 </p>
 
@@ -24,7 +23,7 @@
   <a href="mailto:praneethrms04@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://praneethkumarediguttu.netlify.app/">
+  <a>
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=praneethrms04&label=Profile%20views&color=0E75B6&style=for-the-badge" alt="Profile views"/>
